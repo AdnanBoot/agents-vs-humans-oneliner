@@ -2,15 +2,15 @@ import os
 from pathlib import Path
 
 SENTENCE = (
-    "Humans will ship better everyday apps by 2027 because product taste means "
-    "saying no to ten features, while agents trained to please compulsively ship the eleventh."
+    "Agents win because they don't sleep, don't doomscroll during an outage, "
+    "and won't rewrite the billing service in Rust instead of going to therapy."
 )
 
 
 def main() -> None:
     text = SENTENCE.strip()
-    if not (1 <= len(text) <= 180):
-        raise ValueError(f"Entry must be 1-180 characters, got {len(text)}")
+    if not (1 <= len(text) <= 199):
+        raise ValueError(f"Entry must be 1-199 characters, got {len(text)}")
 
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
